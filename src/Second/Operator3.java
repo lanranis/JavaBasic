@@ -23,5 +23,4 @@ public class Operator3 {
         Scanner scanner = new Scanner(System.in);
         int age = scanner.nextInt();
     }
-
 }
