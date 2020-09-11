@@ -1,4 +1,4 @@
-package Second;
+package second;
 
 /** 1、什么是标识符？
  *  - 在java源程序中自己命名的单词都是标识符

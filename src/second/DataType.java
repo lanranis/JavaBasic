@@ -1,4 +1,4 @@
-package Second;
+package second;
 
 /**
  * 1、java中包括两种数据类型：

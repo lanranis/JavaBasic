@@ -1,4 +1,4 @@
-package Second;
+package second;
 
 /** 1、方法代码片段存在哪里？
  *     方法片段属于.class字节码文件的一部分，字节码文件在类加载时，将其放到了方法区当中

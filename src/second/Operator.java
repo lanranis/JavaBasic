@@ -1,4 +1,4 @@
-package Second;
+package second;
 
 /**逻辑运算符：
  * &  逻辑与
