@@ -2,7 +2,7 @@ package third;
 
 public class User {
     //属性【以下都是成员变量之实例变量】
-    int no;
+    int age;
 
     //String是一种引用数据类型，代表字符串
     //name是一个实例变量，是一个引用
