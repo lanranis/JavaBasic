@@ -1,4 +1,4 @@
-package third;
+package object;
 
 /**
  1、通过一个类可以实例化N个对象

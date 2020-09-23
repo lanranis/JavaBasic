@@ -1,6 +1,6 @@
-package four;
+package four.constructor;
 
-import third.User;
+import object.User;
 
 /**
  * 构造方法：

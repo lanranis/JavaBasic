@@ -1,7 +1,7 @@
-package third;
+package object;
 
 public class Object02 {
-    static String ss;
+    String ss;
     public static void main(String[] args) {
 
         /*

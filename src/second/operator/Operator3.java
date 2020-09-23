@@ -1,4 +1,4 @@
-package second;
+package second.operator;
 
 import java.util.Scanner;
 

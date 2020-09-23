@@ -1,4 +1,4 @@
-package third;
+package object;
 
 public class Address {
     String city;

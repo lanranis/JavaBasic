@@ -1,4 +1,4 @@
-package second;
+package second.operator;
 
 /**逻辑运算符：
  * &  逻辑与

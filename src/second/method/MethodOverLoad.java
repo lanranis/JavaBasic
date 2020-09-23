@@ -1,4 +1,4 @@
-package second;
+package second.method;
 
 /**1、方法的重载：overlord
  *    当功能相似时，尽可能让方法名相同，这个时候就可以使用方法的重载

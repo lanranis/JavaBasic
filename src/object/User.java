@@ -1,4 +1,4 @@
-package third;
+package object;
 
 public class User {
     //属性【以下都是成员变量之实例变量】
