@@ -1,4 +1,4 @@
-package four;
+package four.encapsulation;
 
 /**
  * 封裝的步驟；
