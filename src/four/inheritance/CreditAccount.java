@@ -1,4 +1,4 @@
-package four.extend;
+package four.inheritance;
 
 //该类继承了 Account类
 public class CreditAccount extends Account{

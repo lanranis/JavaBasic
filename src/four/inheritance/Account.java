@@ -1,4 +1,4 @@
-package four.extend;
+package four.inheritance;
 
 public class Account {
     private String actno;

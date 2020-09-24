@@ -1,4 +1,4 @@
-package four.override;
+package four.inheritance.override;
 
 public class Eagle extends Bird {
 

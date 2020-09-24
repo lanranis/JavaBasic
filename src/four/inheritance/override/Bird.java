@@ -1,4 +1,4 @@
-package four.override;
+package four.inheritance.override;
 
 public class Bird extends Animal {
     public void move(){

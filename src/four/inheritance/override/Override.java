@@ -1,4 +1,4 @@
-package four.override;
+package four.inheritance.override;
 
 /*
 方法重载：
