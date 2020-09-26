@@ -1,4 +1,4 @@
-package four.staticKeyWord;
+package four.keyWord.staticKeyWord;
 
 /*
    1、什么时候成员变量声明为实例变量？

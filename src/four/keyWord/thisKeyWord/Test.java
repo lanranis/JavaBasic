@@ -1,4 +1,4 @@
-package four.thisKeyWord;
+package four.keyWord.thisKeyWord;
 
 
 public class Test {

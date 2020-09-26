@@ -1,6 +1,7 @@
 package four.polymorphism;
 
 import four.inheritance.override.Animal;
+import four.inheritance.override.Bird;
 import four.inheritance.override.Cat;
 
 /*
@@ -8,7 +9,7 @@ import four.inheritance.override.Cat;
     1、Animal、Cat、Bird三个类之间的关系：
         Cat继承Animal
         Bird继承Animal
-        Cat和Animal之间没有任何继承关系
+        Cat和Bird之间没有任何继承关系
 
     2、面向对象三大特征：
         封装、继承、多态
@@ -52,15 +53,88 @@ public class Polymorphism {
          5、无论Cat类有没有重写move方法，运行阶段一定调用的是Cat对象的move方法，因为底层
          真实对象就是Cat对象
 
-         6、父类型引用指向子类型对象的这种机制导致程序存在编译阶段绑定和运行阶段绑定两种不同的心态
+         6、父类型引用指向子类型对象的这种机制导致程序存在编译阶段绑定和运行阶段绑定两种不同的形态，
          这种机制称为多态语法机制
          */
         a2.move();
         /*
         分析以下程序为什么不能调用？
-            因为编译阶段编译器检测到a2的类型是Animal类型，从Animal.class字节码文件中查找catchMouse()
-            方法，最终没有找到该方法，导致静态绑定失败，没有绑定成功，也就是说编译失败。
+            因为编译阶段编译器检测到a2的类型是Animal类型，从Animal.class字节码
+            文件中查找catchMouse()方法，最终没有找到该方法，导致静态绑定失败，
+            没有绑定成功，也就是说编译失败。
          */
         //a2.catchMouse();
+        /*
+        需求：
+            假设想让以上的对象执行catchMouse()方法，怎么办？
+                - a2是无法直接调用的，因为a2的类型是Animal，Animal中没有catchMouse方法
+                - 可以将a2强制转换为Cat类型
+                - a2的类型是Animal（父类），转换成Cat类型（子类），
+                   被称为向下转型/downCasting/强制类型转换
+
+                注：向下类型转换也需要两种类型之间必须有继承关系、不然编译报错。
+                   强制类型转换需要加强制类型转换符
+
+                什么时候需要使用向下类型转换呢？
+                    当调用的方法或者访问的属性是子类型中特有的，在父类中当中不存在，必须进行向下转型。
+         */
+        Cat c2 = (Cat)a2;
+        c2.catchMouse();
+
+        //父类型引用指向子类型对象【多态】
+        Animal a3 = new Bird();
+
+        /*
+        1、以下程序编译是没有问题的，因为编译器检查到a3的数据类型是Animal
+            Animal和Cat之间存在继承关系，并且Animal是父类型，Cat是子类型
+            父类型转换成子类型叫做向下转型，语法合格
+
+        2、程序编译虽然通过了，但是程序在运行阶段会出现异常，因为JVM堆内存中
+            真实存在的对象是Bird类型，Bird对象无法转成Cat对象，因为两种类型
+            之间不存在任何继承关系，此时会出现异常：
+                java.lang.ClassCastException
+                类型转换异常，这种异常总是在“向下转型的时候”会发生。
+         */
+        //Cat c3 = (Cat) a3;
+
+        /*
+        1、以上异常只有在强制类型转换的时候会发生，也就是说“向下转型”存在安全隐患，
+        （编译通过，但是运行错误）
+
+        2、向上转型只要编译通过，运行一定不会出问题。 Animal a = new Animal();
+
+        3、向下转型编译通过，运行可能错误：Animal a3 = new Bird(); Cat c3 = (Cat) a3;
+
+        4、怎么避免向下转型出现的错误：ClassCastException
+            使用instanceof运算符可以避免出现以上的异常
+
+        5、instanceof运算符怎么用？
+            5.1 语法格式：
+                引用 instanceof 数据类型名
+
+            5.2 以上运算符的执行结果是布尔类型，结果可能是true/false
+
+            5.3 关于运算结果 true/false：
+                假设： a instanceof Animal
+                true 表示：
+                    a这个引用指向的对象是一个Animal类型
+                false 表示：
+                    a这个引用指向的对象不是一个Animal类型
+
+        6、Java规范中要求：在进行强制类型转换之前，建议采用instanceof运算符
+        进行判断，避免ClassCastException异常的发生，是一种编程习惯
+         */
+
+        if (a3 instanceof Cat){ //a3是一个Cat类型的对象
+            Cat c3 = (Cat)a3;
+            //调用子类对象中特有的方法
+            c3.catchMouse();
+        }
+        else if(a3 instanceof  Bird){ //a3是一个Bird类型的对象
+            Bird b2 = (Bird)a3;
+            //调用子类对象中特有的方法
+            b2.fly();
+        }
     }
 }
+
