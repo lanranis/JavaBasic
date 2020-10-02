@@ -9,6 +9,7 @@ package four.keyWord.finalKeyWord;
     5、final修饰的实例变量必须手动赋值，不能采用系统默认值
     6、final修饰的引用，一旦指向某个对象后，就不能再指向其他对象，那么被指向的对象无法被垃圾回收器回收
       final修饰的引用虽然指向某个对象之后不能再指向其他对象，但是所指的对象内部的内存是可以被修改的
+    7、final修饰的实例变量一般和static联合使用，称为常量
  */
 public class FinalKeyWord {
     //实例变量有默认值，且final修饰的变量一旦赋值不能重新赋值
@@ -39,5 +40,26 @@ public class FinalKeyWord {
 
         //final 修饰的引用虽然指向某个对象之后不能再指向其他对象，但是所指向的对象的内存是可以被修改的
         user.id = 50;
+
+        System.out.println(Chinese.COUNTRY);
     }
 }
+
+class User {
+    int id;
+}
+
+class Chinese{
+    /*
+    需求：每个中国人的国籍都是中国人，而且国籍不发生改变，为了防止国籍被修改，建议加final修饰
+         final常量的实例变量是不可变的，这种变量一般和static联合使用，被称为"常量"
+              public static final 类型 常量名 = 值;
+          java规范中要求所有常量的名字全部大写，每个单词使用下划线连接
+    */
+
+    static final String COUNTRY = "中国";
+    String s = "sss";
+}
+
+
+

@@ -52,27 +52,27 @@ class Customer{
     }
 }
 
-/**
- * 9、this可以用在哪里？
- *      1.可以在实例方法中使用，代表当前对象【语法格式：this.】
- *      2.可以在构造方法中使用，通过当前构造方法调用其他构造方法【语法格式：this(实参)】
- *
- * 重点：this()这种语法只能出现在构造方法第一行
+/*
+  9、this可以用在哪里？
+       1.可以在实例方法中使用，代表当前对象【语法格式：this.】
+       2.可以在构造方法中使用，通过当前构造方法调用其他构造方法【语法格式：this(实参)】
+
+  重点：this()这种语法只能出现在构造方法第一行
  */
 class Date{
     private int year;
     private int month;
     private int day;
 
-    //构造函数
+    // 构造函数
     public Date(int year, int month, int day) {
         this.year = year;
         this.month = month;
         this.day = day;
     }
-    /**
-     * 需求：当程序员调用以下无参数的构造方法时，默认创建日期 1970-10-1
-     */
+
+    // 需求：当程序员调用以下无参数的构造方法时，默认创建日期 1970-10-1
+
     public Date(){
         /*
         this.year = 1970;
