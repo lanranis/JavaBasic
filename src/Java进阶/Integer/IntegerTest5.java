@@ -1,4 +1,4 @@
-package Java进阶.八种包装类;
+package Java进阶.Integer;
 /*
 总结之前所学的经典异常：
     空指针异常：NullPointerException
@@ -21,7 +21,7 @@ public class IntegerTest5 {
     // 2
         //编译的时候没问题，一切符合java语法，运行时会不会出现异常？
         //不是一个数字可以包装成Integer吗？不能，运行时出现异常
-        Integer a = new Integer("中文");
+        //Integer a = new Integer("中文");
 
     // 3
         //重点方法： static int parseInt(String s)
@@ -39,16 +39,20 @@ public class IntegerTest5 {
 
     // 4
         //static Integer valueOf(String s)
-        //静态的：String -> Integer
+        //静态方法：传参String，返回int  String -> Integer
         Integer a1 = Integer.valueOf("100");
         System.out.println(a1);
 
         //static Integer valueOf(int i)
-        //静态的：int -> Integer
+        //静态方法：传参int，返回Integer  int -> Integer
         Integer a2 = Integer.valueOf(100);
         System.out.println(a2);
 
-        Double.valueOf("");
+        Double d1 = Double.valueOf(1);
+        System.out.println(d1);
+
+        Double d2 = Double.valueOf("123");
+        System.out.println(d2);
 
     // 5
         //String -> int
@@ -72,8 +76,6 @@ public class IntegerTest5 {
 
         //Integer -> int 自动拆箱
         int i6 = i5;
-
-
 
     }
 }

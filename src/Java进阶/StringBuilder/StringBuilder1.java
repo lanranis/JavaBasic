@@ -1,4 +1,4 @@
-package Java进阶.String类.StringBuilder;
+package Java进阶.StringBuilder;
 
 /*
 java.lang.StringBuilder

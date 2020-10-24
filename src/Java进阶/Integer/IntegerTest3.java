@@ -1,4 +1,4 @@
-package Java进阶.八种包装类;
+package Java进阶.Integer;
 /*
 Integer 类的两个构造方法：
     Integer(int)
@@ -23,7 +23,8 @@ public class IntegerTest3 {
         Double z = new Double("15926");
         System.out.println(z);
 
-        //通过访问包装类的常量，来获取最大值和最小值
+
+        //通过访问包装类的【常量】，来获取最大值和最小值
         System.out.println("byte的最大值："+Byte.MAX_VALUE);
         System.out.println("byte的最小值："+Byte.MIN_VALUE);
 

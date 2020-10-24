@@ -1,4 +1,4 @@
-package Java进阶.八种包装类;
+package Java进阶.Integer;
 /*
 好消息好消息！：
     在JDK1.5之后引入一种新特性，支持自动拆箱和装箱
