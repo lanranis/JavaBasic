@@ -1,4 +1,4 @@
-package 集合;
+package 集合.List;
 
 import java.util.ArrayList;
 import java.util.Iterator;
