@@ -29,14 +29,15 @@ class Runnable2 implements Runnable{
         for (int i = 0; i < 10; i++) {
             if(run){
                 System.out.println(Thread.currentThread().getName() + "-->" + i);
-                try {
-                    Thread.sleep(1000);
-                } catch (InterruptedException e) {
-                    e.printStackTrace();
-                }
             }else{
                 System.out.println("线程终止，在这里可以保存数据等操作");
                 return;
+            }
+
+            try {
+                Thread.sleep(1000);
+            } catch (InterruptedException e) {
+                e.printStackTrace();
             }
         }
     }
