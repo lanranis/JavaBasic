@@ -6,7 +6,7 @@
     怎么启动线程呢？   调用线程对象的start()方法
 
  */
-public class ThreadTest02 {
+public class InheritThread {
     public static void main(String[] args) {
         //这里是main方法，这里的代码属于主线程，在主栈中运行
         //新建一个分支线程对象

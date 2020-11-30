@@ -1,7 +1,7 @@
 /*
-让位，当前线程暂停，回到就绪状态，让给其他线程
+线程合并
  */
-public class ThreadTest13 {
+public class Join {
     public static void main(String[] args) {
         System.out.println(Thread.currentThread().getName() + "--> begin");
 

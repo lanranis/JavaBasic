@@ -1,7 +1,7 @@
 /*
 常用的合理终止线程的方式
  */
-public class ThreadTest09 {
+public class StopThread {
     public static void main(String[] args) {
         Runnable2 r = new Runnable2();
         Thread t = new Thread(r);

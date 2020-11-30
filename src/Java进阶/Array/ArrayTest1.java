@@ -1,4 +1,4 @@
-package Java进阶.数组Array;
+package Java进阶.Array;
 /*
 Array
     1、数组是一种引用数据类型，不属于基本数据类型，数组的父类是Object

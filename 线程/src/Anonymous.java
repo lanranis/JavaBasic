@@ -1,7 +1,7 @@
 /*
 采用匿名内部类方式实现
  */
-public class ThreadTest04 {
+public class Anonymous {
     public static void main(String[] args) {
         // 创建线程对象，采用匿名内部类的方式
         // 其实是 new [匿名] implements Runnable

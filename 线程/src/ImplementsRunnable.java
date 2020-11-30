@@ -1,7 +1,7 @@
 /*
 实现线程的第二种方式，编写一个类实现java.lang.Runnable接口
  */
-public class ThreadTest03 {
+public class ImplementsRunnable {
     public static void main(String[] args) {
         // 创建一个可运行的对象
         MyRunnable r = new MyRunnable();

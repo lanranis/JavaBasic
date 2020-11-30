@@ -10,7 +10,7 @@
     4、Thread.sleep方法，可以做到这种效果：
         间隔特点的时间，去执行一段特定的代码，每隔多久执行一次
  */
-public class ThreadTest06 {
+public class Sleep {
     public static void main(String[] args) {
 
         // 让当前线程进入休眠，睡眠5秒 当前线程是主线程

@@ -3,7 +3,7 @@
     一个线程（因为程序只有一个栈）
  */
 
-public class ThreadTest01 {
+public class ThreadAmount {
     public static void main(String[] args) {
         System.out.println("main begin");
         m1();

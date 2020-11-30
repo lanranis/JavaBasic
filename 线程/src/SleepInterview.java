@@ -1,7 +1,7 @@
 /*
 sleep方法面试题
  */
-public class ThreadTest07 {
+public class SleepInterview {
     public static void main(String[] args) {
         MyThread2 t1 = new MyThread2();
         Thread    t2 = new MyThread2();

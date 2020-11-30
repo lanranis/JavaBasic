@@ -3,20 +3,14 @@
  */
 public class DeadLock {
     public static void main(String[] args) {
-
         Object o1 = new Object();
         Object o2 = new Object();
-
-        Thread t1 = new Thread1(o1,o2);
-        Thread t2 = new Thread2(o1,o2);
-
-        t1.start();
-        t2.start();
+        new Thread1(o1,o2).start();
+        new Thread2(o1,o2).start();
     }
 }
 
 class Thread1 extends Thread{
-
     Object o1;
     Object o2;
 
@@ -33,15 +27,12 @@ class Thread1 extends Thread{
             } catch (InterruptedException e) {
                 e.printStackTrace();
             }
-            synchronized (o2){
-
-            }
+            synchronized (o2){}
         }
     }
 }
 
 class Thread2 extends Thread{
-
     Object o1;
     Object o2;
 
@@ -58,9 +49,7 @@ class Thread2 extends Thread{
             } catch (InterruptedException e) {
                 e.printStackTrace();
             }
-            synchronized (o1){
-
-            }
+            synchronized (o1){}
         }
     }
 }

@@ -1,7 +1,7 @@
 /*
 设置线程的优先级
  */
-public class ThreadTest11 {
+public class SetPriority {
     public static void main(String[] args) {
         Thread t = new Thread(new Runnable4());
         t.setName("分支线程");

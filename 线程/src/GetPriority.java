@@ -1,7 +1,7 @@
 /*
 获取线程优先级
  */
-public class ThreadTest10 {
+public class GetPriority {
     public static void main(String[] args) {
         System.out.println("最低优先级" + Thread.MIN_PRIORITY);  // 1
         System.out.println("默认优先级" + Thread.NORM_PRIORITY); // 5

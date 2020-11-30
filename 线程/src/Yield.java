@@ -1,7 +1,7 @@
 /*
 让位，当前线程暂停，回到就绪状态，让给其他线程
  */
-public class ThreadTest12 {
+public class Yield {
     public static void main(String[] args) {
         Thread t = new Thread(new Runnable5());
         t.setName("t");

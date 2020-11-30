@@ -2,7 +2,7 @@
 sleep睡眠太久了，如果叫醒一个正在睡眠的线程？
     注意：这个不是中断线程的执行，而是终止线程的睡眠
  */
-public class ThreadTest08 {
+public class InterruptThread {
     public static void main(String[] args) {
         Thread t = new Thread(new Runnable1());
         t.setName("t");

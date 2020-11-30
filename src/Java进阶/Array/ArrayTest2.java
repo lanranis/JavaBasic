@@ -1,4 +1,4 @@
-package Java进阶.数组Array;
+package Java进阶.Array;
 
 import java.sql.SQLOutput;
 import java.util.Arrays;
@@ -72,6 +72,7 @@ public class ArrayTest2 {
         char[] c;
         c = Arrays.copyOfRange(ch4,2,5);
         System.out.println(Arrays.toString(c));
+
 
     }
 }

@@ -16,7 +16,7 @@
     Thread-3
     ...
  */
-public class ThreadTest05 {
+public class GetCurrentThread{
     public static void main(String[] args) {
         // 这个代码出现在main方法中，所以当前线程就是主线程
         Thread currentThread = Thread.currentThread();
