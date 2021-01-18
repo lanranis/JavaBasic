@@ -9,4 +9,31 @@ public class Student {
     protected int age;
     boolean sex;
     private static final Double Math_PI = 3.1415926;
+
+    public Student() {}
+
+    public Student(String name) {
+        this.name = name;
+    }
+
+    public Student(String name,int no){
+        this.name = name;
+        this.no = no;
+    }
+
+    public Student(String name,int no,boolean sex){
+        this.name = name;
+        this.no = no;
+        this.sex = sex;
+    }
+
+    @Override
+    public String toString() {
+        return "Student{" +
+                "name='" + name + '\'' +
+                ", no=" + no +
+                ", age=" + age +
+                ", sex=" + sex +
+                '}';
+    }
 }
