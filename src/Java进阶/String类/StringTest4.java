@@ -1,7 +1,5 @@
 package Java进阶.String类;
 
-import com.sun.corba.se.spi.ior.ObjectKey;
-
 public class StringTest4 {
     public static void main(String[] args) {
         //String类常用的方法
@@ -125,4 +123,5 @@ class Customer{
     public String toString() {
         return "这是重写后的方法~~";
     }
+
 }

@@ -37,18 +37,7 @@ package _3.keyWord.superKeyWord;
 
     在Java语言中不管是new什么对象，最后基类Object类的无参构造方法一定会执行
 
-    注意：在构造方法执行过程中一连串调用了父类的构造方法，
-         父类的构造方法又继续向下调用它的父类的构造方法，但是实际上对象只创建了一个
 
-    思考："super(实参)"到底干什么用？
-        初始化当前对象的父类型特征（属性和方法），并不是创建新对象，实际上对象只创建了一个
-
-    super关键字代表什么？
-        super关键字代表的就是"当前对象"的那部分父类型特征
-
-    java是怎么区分子类和父类的同名属性？
-        this.name：表示当前对象的name属性
-        super.name：表示当前对象父类型特征中的name属性
 
  */
 public class SuperKeyWord {
@@ -100,5 +89,3 @@ class Customer {
         this.name = name;
     }
 }
-
-

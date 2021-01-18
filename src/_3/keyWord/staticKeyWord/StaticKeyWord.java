@@ -59,7 +59,7 @@ public class StaticKeyWord {
     }
 
     public static void main(String[] args) {
-        System.out.println("sdfsd");
+        System.out.println("main主方法");
+        StaticKeyWord s = new StaticKeyWord();
     }
-
 }

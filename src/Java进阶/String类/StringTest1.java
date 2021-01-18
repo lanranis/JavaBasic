@@ -11,8 +11,6 @@ package Java进阶.String类;
     4、在JDK当中双引号括起来的字符串，例如："abc","hello world"都是直接存储在【方法区的字符串常量池】当中
       为什么把字符串存储在一个“字符串常量池”当中呢？
         - 因为字符串在实际的开发中使用得很频繁，为了执行效率，所以把字符串翻到了方法区的字符串常量池当中
-
-    5、
  */
 public class StringTest1 {
     public static void main(String[] args) {

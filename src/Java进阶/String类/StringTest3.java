@@ -35,7 +35,5 @@ public class StringTest3 {
         //将char数组一部分转为字符串
         String s5 = new String(chars,2,3);
         System.out.println(s5);
-
-
     }
 }

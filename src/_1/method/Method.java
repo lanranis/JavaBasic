@@ -18,7 +18,7 @@ package _1.method;
  */
 public class Method {
 
-    static int i = 0;
+    static int i = 0; // 静态变量，存放在方法区中，只要一份
     public static void main(String[] args) {
         int j = 0;
         method(j);
@@ -27,7 +27,6 @@ public class Method {
     public static void method(int j){
         System.out.println(i+++","+j++);
 
-        //i++
         /*System.out.println(i++); 等同于下面的方法
         public void plus(int x = i++){
         System.out.println(x);

@@ -6,6 +6,5 @@ public class Eagle extends Bird {
     public void move() {
       //  super.move();//调用父类的方法
         System.out.println("老鹰捉小鸡~~");
-
     }
 }
