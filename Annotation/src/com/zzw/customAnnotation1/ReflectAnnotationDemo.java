@@ -18,7 +18,6 @@ public class ReflectAnnotationDemo {
             System.out.println(value);
         }
 
-
         Class stringClass = Class.forName("java.lang.String");
         System.out.println(stringClass.isAnnotationPresent(CustomAnnotation.class)); // false
     }
