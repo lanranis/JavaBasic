@@ -51,7 +51,7 @@ public class SuperKeyWord {
             super 只是代表当前对象内部的那一块父类型的特征
          */
         //编译错误：需要‘.’
-        //System.out.println(super);
+//        System.out.println(super);
     }
 
     public static void main(String[] args) {
@@ -78,6 +78,11 @@ class Vip extends Customer{
         System.out.println(super.name+"正在购物"); //张三正在购物
 
         System.out.println(name+"正在购物"); //李四正在购物
+
+        super.dodo();
+    }
+    public void dodo(){
+        System.out.println("子类的方法...");
     }
 }
 
@@ -87,5 +92,8 @@ class Customer {
     public Customer(){}
     public Customer(String name){
         this.name = name;
+    }
+    public void dodo(){
+        System.out.println("父类的方法...");
     }
 }

@@ -55,7 +55,7 @@ public class ListTest1 {
         //4、获取指定对象最后一次出现处的索引
         System.out.println(list.lastIndexOf("c"));
 
-        //5、删除指定下标的元素
+        //5、删除指定下标的元素   
         list.remove(0);
         System.out.println(list.size()); //5
 

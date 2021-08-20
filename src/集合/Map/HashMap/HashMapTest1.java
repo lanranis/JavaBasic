@@ -1,4 +1,9 @@
-package 集合.Map;
+package 集合.Map.HashMap;
+
+import java.util.HashMap;
+import java.util.Map;
+import java.util.Set;
+
 /*
 HashMap集合：
     1、HashMap集合底层是哈希表/散列表的数据结构
@@ -26,4 +31,20 @@ HashMap集合：
 
  */
 public class HashMapTest1 {
+    public static void main(String[] args) {
+        //测试HashMap集合key元素的特点
+        //Integer 是key，它的 hashCode() 和equals() 方法都重写了；
+        Map<Integer,String> map = new HashMap<>();
+        map.put(11, "1");
+        map.put(32, "2");
+        map.put(53, "3");
+        map.put(13, "4"); // key重复，value自动覆盖；
+
+        //遍历Map
+        Set<Map.Entry<Integer,String>> set = map.entrySet();
+        for (Map.Entry<Integer,String> entry:
+             set) {
+            System.out.println(entry.getKey() + " = " + entry.getValue());
+        }
+    }
 }

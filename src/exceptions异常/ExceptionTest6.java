@@ -42,7 +42,7 @@ public class ExceptionTest6 {
         System.out.println("m2 over");
     }
 
-    //throw后面可以抛出多个异常，用逗号隔开
+    //throws后面可以抛出多个异常，用逗号隔开
     //private static void m3() throws FileNotFoundException ,ClassNotFoundException{
     private static void m3() throws FileNotFoundException {
         /*
