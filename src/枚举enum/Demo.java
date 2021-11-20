@@ -6,7 +6,7 @@ package 枚举enum;
  * @Version 1.0
  **/
 public class Demo {
-    enum  Color {
+    enum Color {
         GREEN,
         BLUE,
         YELLOW,
@@ -20,6 +20,9 @@ public class Demo {
 
     public static void main(String[] args) {
         Color c = Color.GREEN;
-        System.out.println(Color.RED);
-}
+        System.out.println(c);
+        for (Color color:Color.values()) {
+            System.out.println(color.ordinal()+". "+color.toString());
+        }
+    }
 }
